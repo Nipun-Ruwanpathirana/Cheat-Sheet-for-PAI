@@ -1,0 +1,193 @@
+# ======================================================
+# SMART HOSPITAL MANAGEMENT DATASET (150 RECORDS)
+# ======================================================
+
+# -----------------------------
+# STAFF RECORDS (50 TUPLES)
+# Format: (name, ward, role)
+# -----------------------------
+
+("Anjali Perera", "ICU", "Nurse")
+("Nimal Fernando", "ICU", "Doctor")
+("Kasun Jayasinghe", "ICU", "Technician")
+("Dilini Amarasinghe", "ICU", "Nurse")
+("Ruwan Silva", "ICU", "Nurse")
+
+("Kavindu Silva", "Emergency", "Doctor")
+("Sachini Jayawardena", "Emergency", "Nurse")
+("Isuru Perera", "Emergency", "Nurse")
+("Chamodi Weerasinghe", "Emergency", "Technician")
+("Pradeep Gunaratne", "Emergency", "Paramedic")
+
+("Saman Kumara", "Surgery", "Doctor")
+("Tharindu Abeysekera", "Surgery", "Technician")
+("Ishara Fernando", "Surgery", "Nurse")
+("Harsha Perera", "Surgery", "Technician")
+("Malithi Dias", "Surgery", "Nurse")
+
+("Pavithra Senanayake", "Pediatrics", "Nurse")
+("Nuwan Jayalath", "Pediatrics", "Doctor")
+("Sanduni Perera", "Pediatrics", "Nurse")
+("Dinesh Rathnayake", "Pediatrics", "Technician")
+("Thilini Karunarathne", "Pediatrics", "Nurse")
+
+("Lakshman Wijesinghe", "Maternity", "Nurse")
+("Shanika Fernando", "Maternity", "Nurse")
+("Ramesh Pathirana", "Maternity", "Technician")
+("Kanchana Silva", "Maternity", "Midwife")
+("Iresha Jayakody", "Maternity", "Midwife")
+
+("Sunil Gunasekara", "Outpatient", "Doctor")
+("Nadeesha Fernando", "Outpatient", "Nurse")
+("Thushari Perera", "Outpatient", "Nurse")
+("Pramod Silva", "Outpatient", "Receptionist")
+("Hashini Abeywardena", "Outpatient", "Assistant")
+
+("Chathura Jayasinghe", "Radiology", "Technician")
+("Ravindu Perera", "Radiology", "Technician")
+("Dulani Fernando", "Radiology", "Nurse")
+("Suresh Kumar", "Radiology", "Doctor")
+("Nirosha Silva", "Radiology", "Assistant")
+
+("Mahesh Perera", "Pharmacy", "Pharmacist")
+("Sanduni Weerasekara", "Pharmacy", "Assistant")
+("Thilak Ranasinghe", "Pharmacy", "Pharmacist")
+("Iroshini Fernando", "Pharmacy", "Assistant")
+("Kushan Jayawardena", "Pharmacy", "Storekeeper")
+
+("Rukshan Dias", "Laboratory", "Technician")
+("Shamali Perera", "Laboratory", "Technician")
+("Anura Kumara", "Laboratory", "Doctor")
+("Dilshan Silva", "Laboratory", "Assistant")
+("Tharuka Fernando", "Laboratory", "Technician")
+
+("Nadeeja Wickramasinghe", "ICU", "Doctor")
+("Shehan Perera", "Emergency", "Doctor")
+("Thilaksha Samarasinghe", "Surgery", "Nurse")
+("Ranga Jayasuriya", "Radiology", "Technician")
+("Sajith Fernando", "Pharmacy", "Assistant")
+
+# -----------------------------
+# MEDICAL RESOURCE RECORDS (100 DICTIONARIES)
+# Format: {equipment, quantity, ward}
+# -----------------------------
+
+{"equipment": "Ventilator", "quantity": 6, "ward": "ICU"}
+{"equipment": "ECG Machine", "quantity": 4, "ward": "ICU"}
+{"equipment": "Oxygen Cylinder", "quantity": 25, "ward": "ICU"}
+{"equipment": "Infusion Pump", "quantity": 8, "ward": "ICU"}
+{"equipment": "Defibrillator", "quantity": 2, "ward": "ICU"}
+
+{"equipment": "Ventilator", "quantity": 3, "ward": "Emergency"}
+{"equipment": "Oxygen Cylinder", "quantity": 30, "ward": "Emergency"}
+{"equipment": "ECG Machine", "quantity": 2, "ward": "Emergency"}
+{"equipment": "Infusion Pump", "quantity": 5, "ward": "Emergency"}
+{"equipment": "Defibrillator", "quantity": 1, "ward": "Emergency"}
+
+{"equipment": "Ventilator", "quantity": 2, "ward": "Surgery"}
+{"equipment": "Anesthesia Machine", "quantity": 3, "ward": "Surgery"}
+{"equipment": "Infusion Pump", "quantity": 6, "ward": "Surgery"}
+{"equipment": "Surgical Lights", "quantity": 4, "ward": "Surgery"}
+{"equipment": "Oxygen Cylinder", "quantity": 15, "ward": "Surgery"}
+
+{"equipment": "Ventilator", "quantity": 1, "ward": "Pediatrics"}
+{"equipment": "Infusion Pump", "quantity": 4, "ward": "Pediatrics"}
+{"equipment": "ECG Machine", "quantity": 1, "ward": "Pediatrics"}
+{"equipment": "Oxygen Cylinder", "quantity": 10, "ward": "Pediatrics"}
+{"equipment": "Syringe Pump", "quantity": 5, "ward": "Pediatrics"}
+
+{"equipment": "Infusion Pump", "quantity": 3, "ward": "Maternity"}
+{"equipment": "Oxygen Cylinder", "quantity": 12, "ward": "Maternity"}
+{"equipment": "Ultrasound Machine", "quantity": 2, "ward": "Maternity"}
+{"equipment": "Fetal Monitor", "quantity": 3, "ward": "Maternity"}
+{"equipment": "Syringe Pump", "quantity": 4, "ward": "Maternity"}
+
+{"equipment": "Blood Pressure Monitor", "quantity": 8, "ward": "Outpatient"}
+{"equipment": "ECG Machine", "quantity": 1, "ward": "Outpatient"}
+{"equipment": "Oxygen Cylinder", "quantity": 5, "ward": "Outpatient"}
+{"equipment": "Infusion Pump", "quantity": 2, "ward": "Outpatient"}
+{"equipment": "Defibrillator", "quantity": 1, "ward": "Outpatient"}
+
+{"equipment": "X-Ray Machine", "quantity": 2, "ward": "Radiology"}
+{"equipment": "CT Scanner", "quantity": 1, "ward": "Radiology"}
+{"equipment": "MRI Scanner", "quantity": 1, "ward": "Radiology"}
+{"equipment": "Ultrasound Machine", "quantity": 3, "ward": "Radiology"}
+{"equipment": "Lead Apron", "quantity": 10, "ward": "Radiology"}
+
+{"equipment": "Medicine Cabinet", "quantity": 6, "ward": "Pharmacy"}
+{"equipment": "Refrigerator", "quantity": 2, "ward": "Pharmacy"}
+{"equipment": "Tablet Counter", "quantity": 1, "ward": "Pharmacy"}
+{"equipment": "Weighing Scale", "quantity": 2, "ward": "Pharmacy"}
+{"equipment": "Label Printer", "quantity": 2, "ward": "Pharmacy"}
+
+{"equipment": "Microscope", "quantity": 6, "ward": "Laboratory"}
+{"equipment": "Centrifuge", "quantity": 3, "ward": "Laboratory"}
+{"equipment": "Blood Analyzer", "quantity": 2, "ward": "Laboratory"}
+{"equipment": "Refrigerator", "quantity": 1, "ward": "Laboratory"}
+{"equipment": "Test Tube Rack", "quantity": 12, "ward": "Laboratory"}
+
+{"equipment": "Ventilator", "quantity": 1, "ward": "Emergency"}
+{"equipment": "Ventilator", "quantity": 0, "ward": "Outpatient"}
+{"equipment": "Ventilator", "quantity": 0, "ward": "Maternity"}
+{"equipment": "Defibrillator", "quantity": 0, "ward": "Pediatrics"}
+{"equipment": "Oxygen Cylinder", "quantity": 4, "ward": "Radiology"}
+
+{"equipment": "Patient Monitor", "quantity": 7, "ward": "ICU"}
+{"equipment": "Suction Machine", "quantity": 3, "ward": "ICU"}
+{"equipment": "Nebulizer", "quantity": 6, "ward": "ICU"}
+{"equipment": "IV Stand", "quantity": 18, "ward": "ICU"}
+{"equipment": "Hospital Bed", "quantity": 20, "ward": "ICU"}
+
+{"equipment": "Patient Monitor", "quantity": 5, "ward": "Emergency"}
+{"equipment": "Suction Machine", "quantity": 2, "ward": "Emergency"}
+{"equipment": "Wheelchair", "quantity": 10, "ward": "Emergency"}
+{"equipment": "Stretcher", "quantity": 8, "ward": "Emergency"}
+{"equipment": "Ambu Bag", "quantity": 12, "ward": "Emergency"}
+
+{"equipment": "Operating Table", "quantity": 2, "ward": "Surgery"}
+{"equipment": "Surgical Instrument Set", "quantity": 10, "ward": "Surgery"}
+{"equipment": "Autoclave", "quantity": 2, "ward": "Surgery"}
+{"equipment": "Suction Machine", "quantity": 2, "ward": "Surgery"}
+{"equipment": "Patient Monitor", "quantity": 4, "ward": "Surgery"}
+
+{"equipment": "Nebulizer", "quantity": 8, "ward": "Pediatrics"}
+{"equipment": "Infant Warmer", "quantity": 2, "ward": "Pediatrics"}
+{"equipment": "Pulse Oximeter", "quantity": 10, "ward": "Pediatrics"}
+{"equipment": "Thermometer", "quantity": 15, "ward": "Pediatrics"}
+{"equipment": "Hospital Bed", "quantity": 12, "ward": "Pediatrics"}
+
+{"equipment": "Delivery Bed", "quantity": 4, "ward": "Maternity"}
+{"equipment": "Infant Warmer", "quantity": 1, "ward": "Maternity"}
+{"equipment": "Pulse Oximeter", "quantity": 6, "ward": "Maternity"}
+{"equipment": "Sterilizer", "quantity": 2, "ward": "Maternity"}
+{"equipment": "Wheelchair", "quantity": 6, "ward": "Maternity"}
+
+{"equipment": "Thermometer", "quantity": 20, "ward": "Outpatient"}
+{"equipment": "Stethoscope", "quantity": 12, "ward": "Outpatient"}
+{"equipment": "Glucometer", "quantity": 6, "ward": "Outpatient"}
+{"equipment": "Pulse Oximeter", "quantity": 8, "ward": "Outpatient"}
+{"equipment": "Wheelchair", "quantity": 4, "ward": "Outpatient"}
+
+{"equipment": "Portable X-Ray", "quantity": 1, "ward": "Radiology"}
+{"equipment": "Contrast Injector", "quantity": 1, "ward": "Radiology"}
+{"equipment": "Radiation Badge", "quantity": 15, "ward": "Radiology"}
+{"equipment": "Patient Trolley", "quantity": 6, "ward": "Radiology"}
+{"equipment": "Film Printer", "quantity": 1, "ward": "Radiology"}
+
+{"equipment": "Medicine Shelf", "quantity": 8, "ward": "Pharmacy"}
+{"equipment": "Barcode Scanner", "quantity": 2, "ward": "Pharmacy"}
+{"equipment": "Cash Register", "quantity": 1, "ward": "Pharmacy"}
+{"equipment": "Cold Storage Box", "quantity": 3, "ward": "Pharmacy"}
+{"equipment": "Pill Splitter", "quantity": 4, "ward": "Pharmacy"}
+
+{"equipment": "PCR Machine", "quantity": 1, "ward": "Laboratory"}
+{"equipment": "Incubator", "quantity": 2, "ward": "Laboratory"}
+{"equipment": "Slide Stainer", "quantity": 1, "ward": "Laboratory"}
+{"equipment": "Gloves Box", "quantity": 30, "ward": "Laboratory"}
+{"equipment": "Sample Container", "quantity": 50, "ward": "Laboratory"}
+
+{"equipment": "Oxygen Regulator", "quantity": 10, "ward": "ICU"}
+{"equipment": "ECG Electrodes Pack", "quantity": 40, "ward": "ICU"}
+{"equipment": "Defibrillator Pads", "quantity": 12, "ward": "Emergency"}
+{"equipment": "Syringe Pump", "quantity": 2, "ward": "Emergency"}
+{"equipment": "Infusion Pump", "quantity": 1, "ward": "Radiology"}

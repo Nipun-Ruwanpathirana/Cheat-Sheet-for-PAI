@@ -1,0 +1,26 @@
+2026-02-21 20:06:44,576 - INFO - Book B006 borrowed by Member 201 at Central.
+2026-02-21 20:06:44,576 - INFO - Borrowing Attempt Completed
+2026-02-21 20:06:44,576 - WARNING - Book B001 is not available in South branch.
+2026-02-21 20:06:44,576 - ERROR - Branch Mismatch: Book B001 is not available in South branch.
+2026-02-21 20:06:44,576 - INFO - Borrowing Attempt Completed
+2026-02-21 20:06:44,576 - ERROR - Validation Error: Member ID 999 not found.
+2026-02-21 20:06:44,576 - INFO - Borrowing Attempt Completed
+2026-02-21 20:06:44,576 - WARNING - Duplicate borrow attempt: Member 201 already has Book B001
+2026-02-21 20:06:44,577 - ERROR - Duplicate Borrow: Duplicate borrow attempt: Member 201 already has Book B001
+2026-02-21 20:06:44,577 - INFO - Borrowing Attempt Completed
+2026-02-21 20:06:44,577 - INFO - Data successfully saved to output/borrowings.csv
+2026-02-21 20:09:38,881 - INFO - Book B006 borrowed by Member 201 at Central.
+2026-02-21 20:09:38,881 - INFO - Borrowing Attempt Completed
+2026-02-21 20:09:38,882 - WARNING - Book B001 is not available in South branch.
+2026-02-21 20:09:38,882 - ERROR - Branch Mismatch: Book B001 is not available in South branch.
+2026-02-21 20:09:38,882 - INFO - Borrowing Attempt Completed
+2026-02-21 20:09:38,882 - ERROR - Validation Error: Member ID 999 not found.
+2026-02-21 20:09:38,882 - INFO - Borrowing Attempt Completed
+2026-02-21 20:09:38,882 - WARNING - Duplicate borrow attempt: Member 201 already has Book B001
+2026-02-21 20:09:38,882 - ERROR - Duplicate Borrow: Duplicate borrow attempt: Member 201 already has Book B001
+2026-02-21 20:09:38,882 - INFO - Borrowing Attempt Completed
+2026-02-21 20:09:38,883 - INFO - Book B006 returned by Member 201.
+2026-02-21 20:09:38,883 - WARNING - Return failed: No record found for Member 201 borrowing Book B006.
+2026-02-21 20:09:38,883 - ERROR - Return Error: Return failed: No record found for Member 201 borrowing Book B006.
+2026-02-21 20:09:38,884 - ERROR - Report Generation Error: Book ID B999 not found in library.
+2026-02-21 20:09:38,884 - INFO - Data successfully saved to output/borrowings.csv

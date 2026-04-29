@@ -1,0 +1,35 @@
+SMART HOSPITAL - DAILY OPERATIONAL REPORT
+=========================================
+
+1. TOTAL STAFF COUNT: 50
+
+2. CRITICAL WARDS (Action Required):
+ - Emergency
+ - Surgery
+ - Pediatrics
+ - Maternity
+ - Outpatient
+ - Radiology
+ - Pharmacy
+ - Laboratory
+
+3. EQUIPMENT SHORTAGES:
+ - Emergency: Fewer than 5 Ventilators
+ - Surgery: Fewer than 5 Ventilators
+ - Pediatrics: Fewer than 5 Ventilators
+ - Maternity: Fewer than 5 Ventilators
+ - Outpatient: Fewer than 5 Ventilators
+ - Radiology: Fewer than 5 Ventilators
+ - Pharmacy: Fewer than 5 Ventilators
+ - Laboratory: Fewer than 5 Ventilators
+
+4. PER-WARD SUMMARY:
+ - Icu: {'Staff Count': 6, 'Total Equipment': 149}
+ - Emergency: {'Staff Count': 6, 'Total Equipment': 93}
+ - Surgery: {'Staff Count': 6, 'Total Equipment': 50}
+ - Pediatrics: {'Staff Count': 5, 'Total Equipment': 68}
+ - Maternity: {'Staff Count': 5, 'Total Equipment': 43}
+ - Outpatient: {'Staff Count': 5, 'Total Equipment': 67}
+ - Radiology: {'Staff Count': 6, 'Total Equipment': 46}
+ - Pharmacy: {'Staff Count': 6, 'Total Equipment': 31}
+ - Laboratory: {'Staff Count': 5, 'Total Equipment': 108}
